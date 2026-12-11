@@ -31,7 +31,7 @@ jdk = "21"
 junit = "4.13.2"
 # Bytecode level for every module; the toolchain that compiles it is JDK 21.
 jvmTarget = "17"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 # KSP 2.3.x supports AGP 9 built-in Kotlin (fixes in 2.3.5/2.3.6/2.3.10); 2.3.13 is marked "Defect in release".
 ksp = "2.3.14"
 ktlint = "1.8.0"
